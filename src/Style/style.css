@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Poppins', sans-serif;
+    }
+
+
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 109px;
+    }
+}
+
+/* Slick Dots Customization */
+.slick-dots li {
+    margin: 0 4px;
+}
+
+.slick-dots li button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #CBD5E1;
+    /* Slate-300 */
+    text-indent: -9999px;
+    /* Hide text */
+    padding: 0;
+}
+
+.slick-dots li button:before {
+    display: none;
+    /* Hide default character */
+}
+
+.slick-dots li.slick-active button {
+    @apply bg-primary;
+    /* Use Tailwind Primary Color */
+    transform: scale(1.2);
+    /* Slightly larger */
+}
